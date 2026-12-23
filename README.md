@@ -158,6 +158,4 @@ EOF
 
 MIT (drawings and code). Hardware is a research prototype — verify all `[VERIFY]` dimensions before fabrication.
 
-## Author
-
 J. Ha — Olfacto Lab, Hanyang University

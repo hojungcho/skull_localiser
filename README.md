@@ -157,5 +157,3 @@ EOF
 ## License
 
 MIT (drawings and code). Hardware is a research prototype — verify all `[VERIFY]` dimensions before fabrication.
-
-J. Ha — Olfacto Lab, Hanyang University
